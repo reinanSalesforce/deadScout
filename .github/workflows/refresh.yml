@@ -4,8 +4,6 @@ name: Atualizar dados (a cada hora)
 # players.json do repositório fica como "plano B" e o site publicado sempre tem a coleta mais recente.
 # O site aberto no navegador rebusca esse arquivo sozinho (botão "Atualizar" e a cada 1 hora).
 on:
-  schedule:
-    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:

@@ -4,8 +4,6 @@ name: Partidas ao vivo (a cada 5 min)
 # `live-data` (branch só com esse arquivo). O site lê esse arquivo via raw.githubusercontent.com (CORS liberado)
 # e se atualiza sozinho, SEM novo deploy. Só há commit quando as partidas mudam.
 on:
-  schedule:
-    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
